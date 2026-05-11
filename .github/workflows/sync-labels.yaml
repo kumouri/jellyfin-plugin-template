@@ -7,6 +7,6 @@ on:
 
 jobs:
   call:
-    uses: jellyfin/jellyfin-meta-plugins/.github/workflows/sync-labels.yaml@master
+    uses: jellyfin/jellyfin-meta-plugins/.github/workflows/sync-labels.yaml@11b6753a94ac12bb0188375fd4aff522a4d939fb # master
     secrets:
       token: ${{ secrets.GITHUB_TOKEN }}

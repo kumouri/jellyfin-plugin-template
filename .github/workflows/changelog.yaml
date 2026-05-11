@@ -13,7 +13,7 @@ on:
 
 jobs:
   call:
-    uses: jellyfin/jellyfin-meta-plugins/.github/workflows/changelog.yaml@master
+    uses: jellyfin/jellyfin-meta-plugins/.github/workflows/changelog.yaml@11b6753a94ac12bb0188375fd4aff522a4d939fb # master
     with:
       repository-name: jellyfin/jellyfin-plugin-template
     secrets:
