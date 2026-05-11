@@ -55,10 +55,10 @@ Navigate to the csproj that was generated, and ensure that you modify the packag
 Skipping this step will prevent your plugin from registering correctly.
 ```
 <ItemGroup>
-    <PackageReference Include="Jellyfin.Controller" Version="10.11.3">
+    <PackageReference Include="Jellyfin.Controller" Version="10.11.8">
         <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
-    <PackageReference Include="Jellyfin.Model" Version="10.11.3">
+    <PackageReference Include="Jellyfin.Model" Version="10.11.8">
         <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
 </ItemGroup>
